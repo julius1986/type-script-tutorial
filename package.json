@@ -4,8 +4,12 @@
   "description": "TypeScript tutorial",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsx watch temp.ts"
   },
   "author": "Yuliy Yefymenko",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "tsx": "^4.23.1"
+  }
 }
